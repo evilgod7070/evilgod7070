@@ -1,3 +1,5 @@
+![Pixel art of a programmer and a cat overlooking a neon city beneath a ringed planet](./orbit.png)
+
 <h1 align="center">✦ &nbsp; Hi, I’m evilgod7070 &nbsp; ✦</h1>
 <p align="center"><strong>Computer science student · AI &amp; machine learning</strong></p>
 
@@ -13,4 +15,4 @@ I built a space-themed study app for engineering maths. Pick a topic, try a few 
 
 - **Python and neural networks** — How does changing a single weight affect a prediction?
 - **Multi-agent systems** — What happens when several agents learn to work together?
-- **Interactive design** — How can a diagram make a research paper easier to understand?
+- **Machine learning** — Why do some models perform well on training data but struggle with new examples?
